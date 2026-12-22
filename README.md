@@ -27,14 +27,30 @@ Hanishelf
 └── Hanishelf.Entities
 ```
 
-- **API:** Handles HTTP requests and responses.
-- **Business:** Contains business logic and application rules.
+- **API:** Handles HTTP requests and responses through controllers.
+- **Business:** Contains business logic, services and DTOs.
 - **DataAccess:** Handles database operations using Entity Framework Core.
-- **Entities:** Contains entity models and data transfer objects (DTOs).
+- **Entities:** Contains database entity models.
+
+## Implemented Features
+
+- Company registration
+
+- Automatic Admin account creation for the first registered user
+
+- Password hashing using ASP.NET Core Identity's PasswordHasher
+
+- Duplicate email checking
+
+- Company and user data persistence using Entity Framework Core
+
+- REST API endpoint for company registration
+
+- Swagger integration and API testing
 
 ## Planned Features
 
-- Company registration and user authentication
+- User login and JWT authentication
 - Role-based authorization (Admin, Manager, Employee)
 - Product and category management
 - Warehouse management
@@ -53,6 +69,8 @@ Database schema changes are managed through EF Core migrations.
 **In Development**
 
 The initial solution structure, entity models, database context, SQL Server connection, and initial database migration have been completed.
+
+The company registration functionality has been implemented and successfully tested through Swagger.
 
 Core application features are being developed incrementally.
 
