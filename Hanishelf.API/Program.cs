@@ -1,3 +1,4 @@
+using Hanishelf.Business.Services;
 using Hanishelf.DataAccess.Context;
 using Microsoft.EntityFrameworkCore;
 
@@ -5,6 +6,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllers();
+builder.Services.AddScoped<CompanyService>();
 builder.Services.AddDbContext<HanishelfDbContext>(options =>
 options.UseSqlServer (
     builder.Configuration.GetConnectionString("DefaultConnection")));
